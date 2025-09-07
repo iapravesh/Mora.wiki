@@ -6,7 +6,5 @@ Here you can find guides, setup instructions, commands, tournaments, moderation 
 **Navigation:**
 - [Setup](Setup)
 - [Commands](Commands)
-- [Tournament System](Tournament-System)
-- [Moderation](Moderation)
 - [Policies](Policies)
 - [FAQ](FAQ)
